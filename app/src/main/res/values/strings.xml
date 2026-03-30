@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Onde Estacionei</string>
+    <string name="titulo">Onde Estacionei?</string>
+    <string name="salvar_localizacao">Salvar localização</string>
+    <string name="abrir_mapa">Abrir no Google Maps</string>
+    <string name="status_inicial">Nenhuma localização salva</string>
+    <string name="title_activity_maps">MapsActivity</string>
+</resources>

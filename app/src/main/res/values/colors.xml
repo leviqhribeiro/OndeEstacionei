@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <color name="azul_app">#1976D2</color>
+        <color name="azul_escuro">#0D47A1</color>
+        <color name="vermelho_pin">#E53935</color>
+        <color name="branco">#FFFFFF</color>
+</resources>
